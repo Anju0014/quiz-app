@@ -1,0 +1,92 @@
+export const questions = [
+  {
+    id: 1,
+    question: "When is International Women's Day celebrated every year?",
+    options: ["February 14", "March 8", "May 9", "August 26"],
+    answer: "March 8",
+  },
+  {
+    id: 2,
+    question: "In which year was the first International Women's Day celebrated?",
+    options: ["1909", "1911", "1920", "1945"],
+    answer: "1911",
+  },
+  {
+    id: 3,
+    question: "Who proposed the idea of an International Women's Day in 1910?",
+    options: ["Rosa Luxemburg", "Clara Zetkin", "Emmeline Pankhurst", "Marie Curie"],
+    answer: "Clara Zetkin",
+  },
+  {
+    id: 4,
+    question: "Which country was the first to grant women the right to vote?",
+    options: ["United Kingdom", "United States", "New Zealand", "Finland"],
+    answer: "New Zealand",
+  },
+  {
+    id: 5,
+    question: "Who was the first woman to win a Nobel Prize (and she won it twice)?",
+    options: ["Rosalind Franklin", "Marie Curie", "Mother Teresa", "Jane Addams"],
+    answer: "Marie Curie",
+  },
+  {
+    id: 6,
+    question: "Who was the first woman to fly solo across the Atlantic Ocean?",
+    options: ["Amelia Earhart", "Bessie Coleman", "Valentina Tereshkova", "Sally Ride"],
+    answer: "Amelia Earhart",
+  },
+  {
+    id: 7,
+    question: "Which Indian woman was the first female Chief Minister in India?",
+    options: ["Indira Gandhi", "Sucheta Kriplani", "Sarojini Naidu", "Pratibha Patil"],
+    answer: "Sucheta Kriplani",
+  },
+  {
+    id: 8,
+    question: "Who is known as the 'Lady with the Lamp' for her nursing reforms?",
+    options: ["Clara Barton", "Florence Nightingale", "Mary Seacole", "Dorothea Dix"],
+    answer: "Florence Nightingale",
+  },
+  {
+    id: 9,
+    question: "Which woman is famous for refusing to give up her bus seat, sparking the Montgomery Bus Boycott?",
+    options: ["Harriet Tubman", "Rosa Parks", "Sojourner Truth", "Angela Davis"],
+    answer: "Rosa Parks",
+  },
+  {
+    id: 10,
+    question: "Who was the first woman Prime Minister of the United Kingdom?",
+    options: ["Theresa May", "Margaret Thatcher", "Indira Gandhi", "Golda Meir"],
+    answer: "Margaret Thatcher",
+  },
+  {
+    id: 11,
+    question: "Which activist and poet became the first Indian woman president of the Indian National Congress?",
+    options: ["Indira Gandhi", "Sarojini Naidu", "Annie Besant", "Vijaya Lakshmi Pandit"],
+    answer: "Sarojini Naidu",
+  },
+  {
+    id: 12,
+    question: "Who was the first woman in space?",
+    options: ["Sally Ride", "Valentina Tereshkova", "Kalpana Chawla", "Mae Jemison"],
+    answer: "Valentina Tereshkova",
+  },
+  {
+    id: 13,
+    question: "The colour most commonly associated with International Women's Day is?",
+    options: ["Red", "Blue", "Purple", "Green"],
+    answer: "Purple",
+  },
+  {
+    id: 14,
+    question: "Which famous artist is known for her self-portraits and Mexican folk culture themes?",
+    options: ["Frida Kahlo", "Georgia O'Keeffe", "Mary Cassatt", "Yayoi Kusama"],
+    answer: "Frida Kahlo",
+  },
+  {
+    id: 15,
+    question: "International Women's Day is observed by the United Nations to promote what?",
+    options: ["Women's sports achievements", "Gender equality and women's rights", "Motherhood celebration", "Fashion industry"],
+    answer: "Gender equality and women's rights",
+  },
+];
